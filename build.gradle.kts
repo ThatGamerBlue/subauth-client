@@ -2,7 +2,7 @@ plugins {
 }
 
 group = "com.thatgamerblue.subauth"
-version = "1.7.4.1"
+version = "1.7.4.2"
 
 repositories {
     mavenCentral()

@@ -55,6 +55,9 @@ fun getMinecraftVersions(): List<String> {
             }
         }
     }
+    if (list.size < 20) {
+        throw RuntimeException("invalid minecraft version list")
+    }
     return list
 }
 
