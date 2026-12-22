@@ -1,7 +1,7 @@
 import com.modrinth.minotaur.Minotaur
 
 val minecraft_version: String = "26.4"
-val supported_minecraft_versions: List<String> = listOf(minecraft_version)
+val supported_minecraft_versions: List<String> = listOf(minecraft_version, "26.4.1")
 val loader_version: String = "0.20.1"
 val fabric_version: String = "0.169.2+26.4"
 
