@@ -8,6 +8,8 @@ include("fabric-26-1")
 include("fabric-26-2")
 include("fabric-26-3")
 include("fabric-26-4")
+include("neoforge-26-3")
+include("neoforge-26-4")
 
 
 pluginManagement {
@@ -19,7 +21,10 @@ pluginManagement {
 
     plugins {
         val loomVersion = "1.19-SNAPSHOT"
-        id ("net.fabricmc.fabric-loom") version loomVersion
+        id("net.fabricmc.fabric-loom") version loomVersion
         id("net.fabricmc.fabric-loom-remap") version loomVersion
+
+        val moddevVersion = "2.0.151"
+        id("net.neoforged.moddev") version moddevVersion
     }
 }

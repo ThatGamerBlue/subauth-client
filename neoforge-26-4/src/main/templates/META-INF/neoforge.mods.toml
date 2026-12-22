@@ -1,0 +1,32 @@
+license="${mod_license}"
+
+[[mods]] #mandatory
+
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="ThatGamerBlue"
+
+description='''
+SubAuth mod for authenticating game servers.
+'''
+
+[[mixins]]
+config="${mod_id}.mixins.json"
+
+[[accessTransformers]]
+file="META-INF/accesstransformer.cfg"
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
